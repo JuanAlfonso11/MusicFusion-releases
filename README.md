@@ -9,7 +9,10 @@ Instaladores de **MusicFusion**: tu biblioteca de música de iTunes en la PC, co
 | PC (Windows 10/11, 64 bits) | [MusicFusion-Setup.msi](https://github.com/JuanAlfonso11/MusicFusion-releases/releases/latest/download/MusicFusion-Setup.msi) | Doble clic y seguir los pasos. No necesita administrador. |
 | Teléfono Android 8 o más nuevo | [MusicFusion.apk](https://github.com/JuanAlfonso11/MusicFusion-releases/releases/latest/download/MusicFusion.apk) | Abrir el enlace en el teléfono, descargar y abrir el archivo. Android pide permiso para instalar: aceptarlo. |
 
-Después de esto **ya no hay que bajar nada a mano**: al abrirse, MusicFusion (PC y teléfono) avisa cuando hay una versión nueva y se actualiza con un toque.
+Después de esto **ya no hay que bajar nada a mano**:
+
+- **PC:** la versión nueva se baja sola mientras usas MusicFusion y se instala al cerrarlo. Al abrirlo otra vez te muestra qué cambió.
+- **Teléfono:** se baja sola y se instala cuando sales de la app sin música sonando, y al abrirla te muestra qué cambió. La primera vez Android pide tocar **Instalar** (y permitir instalar desde MusicFusion); después ya no.
 
 ## Reportar un problema o una idea
 
